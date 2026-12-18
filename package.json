@@ -1,6 +1,6 @@
 {
   "name": "@marinedotsh/better-auth-plugin-template",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "A Better Auth plugin that restricts account creation to allowlisted email domains.",
   "license": "MIT",
   "private": false,
