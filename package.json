@@ -62,7 +62,7 @@
     "@better-auth/core": "1.7.17",
     "@biomejs/biome": "2.6.5",
     "@changesets/cli": "^3.0.3",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "better-auth": "1.7.17",
     "publint": "^0.3.25",
     "tsdown": "^0.23.4",
