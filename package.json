@@ -59,7 +59,7 @@
   "types": "./dist/index.d.ts",
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
-    "@better-auth/core": "1.7.17",
+    "@better-auth/core": "1.7.30",
     "@biomejs/biome": "2.6.5",
     "@changesets/cli": "^3.0.3",
     "@types/node": "^26.6.6",
